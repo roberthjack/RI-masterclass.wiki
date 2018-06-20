@@ -1,4 +1,4 @@
-Welcome to the PD & BELA Masterclass!
+Welcome to today's workshop on making music with paper circuits!
 
 # Today's Schedule
 
@@ -6,7 +6,7 @@ Welcome to the PD & BELA Masterclass!
 
 * [[Introduction to Programming with Pure Data|01_Introduction to Programming with PD]]
 * [[Playing an Audio File in PD|02_Playing an Audio File in PD]]
-* Playing an Audio File when Above a Threshold
+* [[Playing an Audio File when Above a Threshold|03_Playing an Audio File when Above a Threshold]]
 * Introduction to Audio Effects: Signal Flow and Types
 * Add and Control an Audio Effect
 * Playing Two Audio Samples and Controlling Audio Effects
