@@ -43,3 +43,5 @@ The next block we will introduce is the number block which allows you to input a
 ![PD-number](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-number.png)
 
 ## The message block
+
+![PD-message](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-message.png)
