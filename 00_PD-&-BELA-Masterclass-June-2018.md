@@ -4,19 +4,19 @@ Welcome to the PD & BELA Masterclass!
 
 ## 10.00am - 11.30am Part 1 
 
-* Introduction to programming with Pure Data
-* Playing an audio file in PD
-* Playing an audio file when above a threshold
-* Introduction to audio effects: signal flow and types
-* Add and control an audio effect
-* Playing four audio samples and controlling four audio effects
+* Introduction to Programming with Pure Data
+* Playing an Audio File in PD
+* Playing an Audio File when Above a Threshold
+* Introduction to Audio Effects: Signal Flow and Types
+* Add and Control an Audio Effect
+* Playing Four Audio Samples and Controlling Four Audio Effects
 
 ## 11.30am - 12.30am BREAK
 
 ## 11.45am - 12.30am Part 2 
 
 * Intro to Bela & Putting PD code in Bela
-* Use Belascope to "view" interactions with analogue sensors
-* Playing audio file based on analogue sensor
-* Control audio effect based on analogue sensor
-* Shared performance
+* Use Belascope to "View" Interactions with Analogue Sensors
+* Playing Audio File Based on Analogue Sensor
+* Control Audio Effect Based on Analogue Sensor
+* Shared Performance
