@@ -1,4 +1,4 @@
-Welcome to the RI Masterclass!
+Welcome to the PD & BELA Masterclass!
 
 # Today's Schedule
 
