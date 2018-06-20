@@ -8,7 +8,7 @@ The application icon looks like this:
 
 It will launch a window that looks like this:
 
-![PD-console](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-window.jpg)
+![PD-patch](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-patch.png)
 
 This window is the console where any error messages from Pd or messages you create in your program will be printed.
 
