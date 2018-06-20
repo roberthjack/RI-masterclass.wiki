@@ -16,7 +16,7 @@ This window is the console where any error messages from Pd or messages you crea
 
 Programs that you write in Pd are called patches. Go to **File -> New** to open a window that looks like this:
 
-![PD-console](https://github.com/roberthjack/RI-masterclass/wiki/Images/patch-window.jpg)
+![PD-patch](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-patch.jpg)
 
 # 3. Coding in Pd
 
