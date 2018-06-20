@@ -7,8 +7,8 @@ Welcome to the PD & BELA Masterclass!
 * Introduction to programming with Pure Data
 * Playing an audio file in PD
 * Playing an audio file when above a threshold
-* * Introduction to audio effects
-* * Signal flow
+** Introduction to audio effects
+** Signal flow
 * Types
 * Add and control an audio effect
 * Playing four audio samples and controlling four audio effects
