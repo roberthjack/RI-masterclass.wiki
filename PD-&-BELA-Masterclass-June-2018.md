@@ -15,10 +15,10 @@ Welcome to the PD & BELA Masterclass!
 
 ## 11.30am - 12.30am BREAK
 
+## 11.45am - 12.30am Part 2 
+
 * Intro to Bela & Putting PD code in Bela
 * Use Belascope to "view" interactions with analogue sensors
 * Playing audio file based on analogue sensor
 * Control audio effect based on analogue sensor
 * Shared performance
-
-## 11.45am - 12.30am Part 2 
