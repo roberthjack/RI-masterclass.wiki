@@ -4,6 +4,14 @@ Welcome to the PD & BELA Masterclass!
 
 ## 10.00am - 11.30am Part 1 
 
+* Introduction to programming with Pure Data
+* Playing an audio file in PD
+* Playing an audio file when above a threshold
+* * Introduction to audio effects
+* * Signal flow
+* Types
+* Add and control an audio effect
+* Playing four audio samples and controlling four audio effects
 
 ## 11.30am - 12.30am BREAK
 
