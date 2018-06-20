@@ -17,3 +17,14 @@ This window is where any error messages from Pd or messages you create in your p
 Programs that you write in Pd are called patches. Go to *File -> New* to open a window that looks like this:
 
 ![PD-console](https://github.com/roberthjack/RI-masterclass/wiki/Images/patch-window.jpg)
+
+# 3. Coding in Pd
+
+The main way we code in Pd is by connecting blocks together. There are three important blocks that we will use today.
+
+### The object block
+
+To create an object you can either go to *Put -> Object* or use the shortcut *ctrl + 1*. Create the following object:
+
+![PD-headphones](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-object-headphones.png)
+
