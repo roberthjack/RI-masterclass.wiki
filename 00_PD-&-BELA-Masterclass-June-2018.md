@@ -9,7 +9,7 @@ Welcome to the PD & BELA Masterclass!
 * Playing an Audio File when Above a Threshold
 * Introduction to Audio Effects: Signal Flow and Types
 * Add and Control an Audio Effect
-* Playing Four Audio Samples and Controlling Four Audio Effects
+* Playing Two Audio Samples and Controlling Audio Effects
 
 ## 11.30am - 12.30am BREAK
 
