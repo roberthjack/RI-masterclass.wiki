@@ -4,4 +4,4 @@ Pure Data (also called Pd) is a programming language where code is written by co
 
 The application icon looks like this:
 
-![PD-icon](https://github.com/roberthjack/RI-masterclass/wiki/01_Introduction-to-Programming-with-PD/pd-icon.jpg)
+![PD-icon](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-icon.jpg)
