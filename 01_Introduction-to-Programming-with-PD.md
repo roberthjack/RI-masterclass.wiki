@@ -10,7 +10,7 @@ It will launch a window that looks like this:
 
 ![PD-console](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-window.jpg)
 
-This window is where any error messages from Pd or messages you create in your program will be printed.
+This window is the console where any error messages from Pd or messages you create in your program will be printed.
 
 # 2. Start a new Pd patch
 
@@ -26,8 +26,10 @@ The main way we code in Pd is by connecting blocks together. There are three imp
 
 To create an object you can either go to **Put -> Object** or use the shortcut **ctrl + 1**. Create the following object:
 
-![PD-osc](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-osc.png)
+![PD-headphones](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-object-headphones.png)
 
 This object is where we get the audio output from that we'll listen to through our headphones, but just now there is nothing connected to it. Let's add a tone to check everything is working.
 
-![PD-headphones](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-object-headphones.png)
+![PD-osc](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-osc.png)
+
+You should now hear a tone playing through your headphones. If you do not here anything then go to the console window and make sure that the check box next to DSP is ticked.
