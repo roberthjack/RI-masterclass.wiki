@@ -5,3 +5,15 @@ Pure Data (also called Pd) is a programming language where code is written by co
 The application icon looks like this:
 
 ![PD-icon](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-icon.jpg)
+
+It will launch a window that looks like this:
+
+![PD-console](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-window.jpg)
+
+This window is where any error messages from Pd or messages you create in your program will be printed.
+
+# 2. Start a new Pd patch
+
+Programs that you write in Pd are called patches. Go to *File -> New* to open a window that looks like this:
+
+![PD-console](https://github.com/roberthjack/RI-masterclass/wiki/Images/patch-window.jpg)
