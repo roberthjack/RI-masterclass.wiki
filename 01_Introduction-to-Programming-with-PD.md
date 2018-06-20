@@ -22,6 +22,8 @@ Programs that you write in Pd are called patches. Go to **File -> New** to open 
 
 The main way we code in Pd is by connecting blocks together. There are three important blocks that we will use today.
 
+To edit a patch in Pd we need to enter **edit mode**. You can do this by going to **Edit -> Edit Mode** or by using the shortcut **ctrl + e**.
+
 ## The object block
 
 To create an object you can either go to **Put -> Object** or use the shortcut **ctrl + 1**. Create the following object:
