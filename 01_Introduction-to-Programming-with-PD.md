@@ -26,5 +26,5 @@ The main way we code in Pd is by connecting blocks together. There are three imp
 
 To create an object you can either go to *Put -> Object* or use the shortcut *ctrl + 1*. Create the following object:
 
-![PD-headphones](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-object-headphones.png)
+![PD-osc](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-osc.png)
 
