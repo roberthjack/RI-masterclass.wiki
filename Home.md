@@ -19,4 +19,4 @@ Welcome to today's workshop on making music with paper circuits!
 * [[Using Belascope to Observe Interactions with Analogue Sensors|07_Using Belascope to Observe Interactions with Analogue Sensors]]
 * [[Playing Audio File Based on Analogue Sensor|08_Playing Audio File Based on Analogue Sensor]]
 * [[Control Audio Effect Based on Analogue Sensor|09_Control Audio Effect Based on Analogue Sensor]]
-* Shared Performance
+* [[Shared Performance|10_Shared Performance]]
