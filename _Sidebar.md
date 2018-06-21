@@ -12,7 +12,7 @@
 
 [[6. Intro to Bela and Putting PD Code on Bela]]
 
-[[7. Using Belascope to Observe Interactions with Analogue Sensors﻿﻿]]
+[[7. Using Belascope to Observe Interactions with Analogue Sensors]]
 
 [[]]
 
