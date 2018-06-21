@@ -9,3 +9,5 @@
 [[4. Add and Control an Audio Effect]]
 
 [[5. Playing Two Audio Samples and Controlling Audio Effects]]
+
+[[6. Intro to Bela and Putting PD Code on Bela]]
