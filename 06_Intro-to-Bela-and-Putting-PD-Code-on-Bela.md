@@ -8,6 +8,8 @@ The sensors we are using today are Force Sensitive Resistors. We can measure the
 
 Open up a browser window (best with Chrome) and visit `192.168.7.2`. This will bring up the main interface we will use to program the Bela board.
 
+![ide-open](https://github.com/roberthjack/RI-masterclass/wiki/Images/IDE_open.png)
+
 To run our Pd patch we need to save our project and make sure it is called `_main.pd`. Navigate to this file on your computer and drag and drop the file on the browser. This will update the code that is going to run on the board.
 
 To start the project running press the **run** button.
