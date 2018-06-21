@@ -16,7 +16,7 @@ Welcome to today's workshop on making music with paper circuits!
 ## 11.45am - 12.30am Part 2 
 
 * [[Intro to Bela & Putting PD code in Bela|06_Intro to Bela and Putting PD Code on Bela]]
-* [[Use Belascope to "View" Interactions with Analogue Sensors|07_Use Belascope to "View" Interactions with Analogue Sensors]]
+* [[Using Belascope to Observe Interactions with Analogue Sensors|07_Using Belascope to Observe Interactions with Analogue Sensors]]
 * [[Playing Audio File Based on Analogue Sensor|08_Playing Audio File Based on Analogue Sensor]]
 * [[Control Audio Effect Based on Analogue Sensor|09_Control Audio Effect Based on Analogue Sensor]]
 * Shared Performance
