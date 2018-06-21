@@ -14,6 +14,6 @@
 
 [[7. Using Belascope to Observe Interactions with Analogue Sensors]]
 
-[[]]
+[[8. Playing Audio File Based on Analogue Sensor]]
 
 [[]]
