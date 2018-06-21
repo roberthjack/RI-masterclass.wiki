@@ -8,7 +8,7 @@ The application icon looks like this:
 
 It will launch a window that looks like this:
 
-![PD-patch](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-patch.png)
+![PD-window](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-window.png)
 
 This window is the console where any error messages from Pd or messages you create in your program will be printed.
 
@@ -16,7 +16,7 @@ This window is the console where any error messages from Pd or messages you crea
 
 Programs that you write in Pd are called patches. Go to **File -> New** to open a window that looks like this:
 
-![PD-patch](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-patch.jpg)
+![PD-patch](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-patch.png)
 
 # 3. Coding in Pd
 
