@@ -1,1 +1,1 @@
-[Image of patch]
+![bela-play](https://github.com/roberthjack/RI-masterclass/wiki/Images/pd-playsample.png)
