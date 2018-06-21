@@ -7,3 +7,5 @@
 [[3. Playing an Audio File when Above a Threshold]]
 
 [[4. Add and Control an Audio Effect]]
+
+[[5. Playing Two Audio Samples and Controlling Audio Effects]]
