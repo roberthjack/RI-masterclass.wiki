@@ -1,6 +1,6 @@
 Bela is a small computer that we can program to run our Pure Data patches. It also allows us to interact with many different types of sensors that can measure our movements.
 
-[Photo of Bela Board]
+![bela-sensors](https://github.com/roberthjack/RI-masterclass/wiki/Images/bela-sensors.jpg)
 
 The sensors we are using today are Force Sensitive Resistors. We can measure the amount of force we put on the sensor. We have eight of them on the sheet of paper in front of us.
 
