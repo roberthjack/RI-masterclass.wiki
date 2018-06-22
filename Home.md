@@ -7,7 +7,6 @@ Welcome to today's workshop on making music with paper circuits!
 * [[Introduction to Programming with Pure Data|1. Introduction to Programming with PD]]
 * [[Playing an Audio File in PD|2. Playing an Audio File in PD]]
 * [[Playing an Audio File when Above a Threshold|3. Playing an Audio File when Above a Threshold]]
-* [[Introduction to Audio Effects: Signal Flow and Types]]
 * [[Add and Control an Audio Effect|4. Add and Control an Audio Effect]]
 * [[Playing Two Audio Samples and Controlling Audio Effects|5. Playing Two Audio Samples and Controlling Audio Effects]]
 
